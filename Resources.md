@@ -4,3 +4,6 @@
 - https://freshman.tech/learn-node/
 - https://glacial-ridge-94155.herokuapp.com/
 - https://devcenter.heroku.com/articles/getting-started-with-nodejs
+
+# PostgreSQL
+- https://devcenter.heroku.com/articles/getting-started-with-nodejs#provision-a-database
